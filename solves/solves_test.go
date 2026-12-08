@@ -75,6 +75,7 @@ func (te *testExpects) runTests(tester *testing.T) {
 
 		if ff.f == nil {
 			tester.Errorf("%s is nil", ffString)
+			return
 		}
 
 		if got := ff.f(*ff.input); got != ff.expectedValue {
