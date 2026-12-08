@@ -17,6 +17,7 @@ type sfp struct {
 // Local solution function pairs.
 var sfps = []sfp{
 	{d1s1, d1s2},
+	{d2s1, d2s2},
 }
 
 // Global type for a solve instance. It contains both full and sample inputs. It holds function
