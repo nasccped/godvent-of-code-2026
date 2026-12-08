@@ -104,3 +104,9 @@ func TestD1(t *testing.T) {
 	te.setupSampleExpectations(186276, 193050).setupFullExpectations(392977760, 93999312)
 	te.runTests(t)
 }
+
+func TestD2(t *testing.T) {
+	te := newTestExpects(2)
+	te.setupSampleExpectations(16, 32).setupFullExpectations(3415, 5467)
+	te.runTests(t)
+}
